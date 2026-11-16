@@ -58,3 +58,9 @@ vim.api.nvim_create_autocmd("User", {
     map("s", "<C-v>", '<C-g>"_c<C-r><C-r>+', { desc = "Paste over selection" })
   end,
 })
+
+vim.o.winborder = "rounded" -- rounded borders on hover docs, diagnostics, and other floats
+vim.o.winblend = 12
+vim.o.pumblend = 12
+
+vim.cmd.colorscheme("frutiger-aero")

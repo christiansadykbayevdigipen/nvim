@@ -7,7 +7,11 @@ return {
   },
   config = function()
     local telescope = require("telescope")
-    telescope.setup({})
+    telescope.setup({
+  defaults = {
+    borderchars = { "─", "│", "─", "│", "╭", "╮", "╯", "╰" },
+  },
+})
     pcall(telescope.load_extension, "fzf")
 
     local b = require("telescope.builtin")
